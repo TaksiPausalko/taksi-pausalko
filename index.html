@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taksi Paušalko – program za paušalne taksi obrtnike</title>
+<meta name="description" content="Program za paušalne taksi obrtnike: Bolt, Uber i Wizi računi, KPR obrazac, PO-SD, doprinosi, polog gotovine i financije. Svi podaci ostaju na vašem računalu.">
+<style>
+  :root { --zeleno: #1f7a4d; --zeleno-tamno: #155c39; --svijetlo: #eef6f1; --tekst: #1d2a24; --sivo: #5b6b63; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: var(--tekst); line-height: 1.6; background: #fff; }
+  .okvir { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--zeleno); color: #fff; padding: 56px 0 64px; }
+  header h1 { margin: 0 0 8px; font-size: 2.4rem; }
+  header p { margin: 0 0 28px; font-size: 1.15rem; max-width: 640px; opacity: .95; }
+  .gumb { display: inline-block; background: #fff; color: var(--zeleno-tamno); font-weight: 600; padding: 13px 26px;
+          border-radius: 6px; text-decoration: none; font-size: 1.05rem; }
+  .gumb:hover { background: var(--svijetlo); }
+  .napomena { font-size: .9rem; opacity: .85; margin-top: 12px; }
+  section { padding: 48px 0; }
+  section:nth-of-type(even) { background: var(--svijetlo); }
+  h2 { margin: 0 0 20px; font-size: 1.6rem; color: var(--zeleno-tamno); }
+  .mreza { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .kartica { background: #fff; border: 1px solid #d6e6dc; border-radius: 8px; padding: 18px 20px; }
+  .kartica h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .kartica p { margin: 0; color: var(--sivo); }
+  ol, ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  footer { padding: 28px 0; color: var(--sivo); font-size: .9rem; border-top: 1px solid #e3ebe6; }
+  a { color: var(--zeleno-tamno); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="okvir">
+    <h1>Taksi Paušalko</h1>
+    <p>Program za taksi obrtnike u paušalnom oporezivanju: računi s Bolta, Ubera i Wizija, KPR obrazac, PO-SD,
+       doprinosi, polog gotovine i financije na jednom mjestu. Svi podaci ostaju na vašem računalu.</p>
+    <a class="gumb" href="https://github.com/TaksiPausalko/taksi-pausalko/releases/latest">Preuzmi za Windows</a>
+    <div class="napomena">Besplatno isprobavanje 15 dana. Windows 10 ili 11.</div>
+  </div>
+</header>
+
+<section>
+  <div class="okvir">
+    <h2>Što program radi</h2>
+    <div class="mreza">
+      <div class="kartica"><h3>Računi s platformi</h3><p>Preuzima i obračunava račune s Bolta, Ubera i Wizija, razdvaja gotovinu i aplikaciju.</p></div>
+      <div class="kartica"><h3>KPR obrazac</h3><p>Dnevni promet se sam upisuje u knjigu prometa, za svaku platformu i ukupno.</p></div>
+      <div class="kartica"><h3>PO-SD</h3><p>Ukupan promet za godinu i procjena poreznog razreda za sljedeću godinu.</p></div>
+      <div class="kartica"><h3>Doprinosi, porez, članarine</h3><p>Podsjetnik na rokove, uplatnica s HUB3 bar kodom i evidencija uplata.</p></div>
+      <div class="kartica"><h3>Polog gotovine</h3><p>Koliko gotovine treba položiti u banku, prema fiskaliziranim računima.</p></div>
+      <div class="kartica"><h3>Financije</h3><p>Prihodi, troškovi, stanje bankovnog računa i pregled poslovanja.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="okvir">
+    <h2>Licence</h2>
+    <div class="mreza">
+      <div class="kartica"><h3>Demo</h3><p>15 dana besplatno. Obračun računa radi samo za tekući mjesec.</p></div>
+      <div class="kartica"><h3>Standard</h3><p>Jedan obrt, godinu dana.</p></div>
+      <div class="kartica"><h3>Pro</h3><p>Više obrta, godinu dana. Za knjigovodstvene servise.</p></div>
+    </div>
+    <p>Cijene i narudžba licence: <a href="mailto:cukolo.dario@gmail.com">cukolo.dario@gmail.com</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="okvir">
+    <h2>Instalacija</h2>
+    <ol>
+      <li>Preuzmite instalaciju gumbom <b>Preuzmi za Windows</b> (datoteka u odjeljku Assets).</li>
+      <li>Ako Windows prikaže upozorenje „Windows je zaštitio vaše računalo”, kliknite <b>Više informacija</b> pa <b>Svejedno pokreni</b>.</li>
+      <li>Za pravilan prikaz KPR obrazaca instalirajte besplatni <a href="https://www.libreoffice.org/download/download-libreoffice/">LibreOffice</a>.</li>
+      <li>Pri prvom pokretanju upišite OIB obrta i popunite matične podatke.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="okvir">
+    <h2>Podrška</h2>
+    <p>Pomoć na daljinu ide preko programa <a href="https://anydesk.com/en/downloads/windows">AnyDesk</a>.
+       Prva dva sata spajanja su besplatna (preporuka: prvi sat odmah nakon instalacije i unosa matičnih podataka),
+       a svaki sljedeći naplaćuje se prema važećem cjeniku.</p>
+    <p>Pitanja i prijedlozi: <a href="mailto:cukolo.dario@gmail.com">cukolo.dario@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="okvir">Taksi Paušalko. Iznosi i uplatnice u programu su informativni; prije uplate provjerite iznos i primatelja.</div>
+</footer>
+
+</body>
+</html>
